@@ -1,0 +1,19 @@
+{
+  "name": "hls-downloader-api",
+  "version": "1.0.0",
+  "description": "REST API for downloading HLS video streams as MP4",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "m3u8-parser": "^6.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
